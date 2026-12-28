@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.USE_BIOMETRIC"/>
+    <uses-permission android:name="android.permission.USE_FINGERPRINT"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.NEARBY_WIFI_DEVICES" android:usesPermissionFlags="neverForLocation"/>
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-feature android:name="android.hardware.bluetooth_le" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera" android:required="false"/>
+
+    <queries>
+        <package android:name="app.grapheneos.camera"/>
+        <package android:name="app.attestation.auditor"/>
+        <package android:name="app.grapheneos.pdfviewer"/>
+        <package android:name="org.torproject.android"/>
+        <package android:name="app.grapheneos.apps"/>
+        <package android:name="org.grapheneos.vanadium"/>
+        <package android:name="app.grapheneos.info"/>
+        <intent><action android:name="android.intent.action.MAIN"/></intent>
+        <intent><action android:name="android.accessibilityservice.AccessibilityService"/></intent>
+        <intent><action android:name="android.net.VpnService"/></intent>
+        <intent><action android:name="android.service.notification.NotificationListenerService"/></intent>
+    </queries>
+
+    <application
+        android:label="CODE MORS"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:theme="@style/AppTheme"
+        android:allowBackup="false">
+        <activity android:name=".MainActivity" android:exported="true" android:excludeFromRecents="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:name=".ChatActivity" android:exported="false" android:excludeFromRecents="true"/>
+        <activity android:name=".QrActivity" android:exported="false" android:excludeFromRecents="true"/>
+    </application>
+</manifest>

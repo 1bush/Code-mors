@@ -1,0 +1,24 @@
+{
+  "name": "code-mors",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "description": "CODE MORS - GHOST RELAY v1 hybrid: SMP-style relay queue + Double Ratchet + Ratchet-Bound Queue Rotation (RBQR).",
+  "scripts": {
+    "relay": "node relay/server.js --port 7000",
+    "relay:nolog": "node relay/server.js --port 7000 --no-log",
+    "test": "node test-hybrid.js",
+    "test:sentinel": "node test-sentinel.js",
+    "test:pairing": "node test-pairing.js",
+    "test:pq": "node test-pq.js",
+    "test:threshold": "node test-threshold.js",
+    "test:hardlava": "node test-hardlava.js",
+    "test:mors": "node test-mors.js",
+    "serve:test": "node test-server.js",
+    "serve:test:http": "node test-server.js --http --port 8080",
+    "cert": "node tools/make_cert.js",
+    "test:all": "node test-hybrid.js && node test-sentinel.js && node test-pairing.js && node test-app-flow.js && node test-pq.js && node test-threshold.js && node test-hardlava.js && node test-mors.js",
+    "test:app": "node test-app-flow.js",
+    "sentinel:demo": "start sentinel-demo.html"
+  }
+}

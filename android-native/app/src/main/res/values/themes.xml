@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- CODE MORS: vetem tema SIGNAL blu + e bardhe brenda aplikacionit. Ngjyrat tona: accent #3A67FF, sfond #ffffff. -->
+
+    <style name="themeSignal" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">#ffffff</item>
+        <item name="android:statusBarColor">#3A67FF</item>
+        <item name="android:navigationBarColor">#ffffff</item>
+        <item name="android:textColor">#1a1a1a</item>
+        <item name="colorAccent">#3A67FF</item>
+        <item name="android:textColorPrimary">#1a1a1a</item>
+        <item name="android:textColorSecondary">#5f6368</item>
+    </style>
+</resources>

@@ -1,0 +1,11 @@
+<resources>
+    <!-- CAMO THEME (woodland) — sfond kamuflazh + scrim i errët për lexueshmëri -->
+    <!-- AppTheme alias -> vetem SIGNAL blu #3A67FF + e bardhe (#ffffff). Logoja ekzistuese nuk ndryshohet. -->
+    <style name="AppTheme" parent="themeSignal">
+        <item name="android:windowBackground">#ffffff</item>
+        <item name="android:statusBarColor">#3A67FF</item>
+        <item name="android:navigationBarColor">#ffffff</item>
+        <item name="android:textColor">#1a1a1a</item>
+        <item name="colorAccent">#3A67FF</item>
+    </style>
+</resources>
